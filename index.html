@@ -255,6 +255,26 @@
       background: rgba(0,0,0,0.25);
     }
 
+    /* --- SpotiList kart varyantı --- */
+    .preview-spoti {
+      padding: 0 28px;
+      align-items: flex-end;
+      gap: 6px;
+      background: radial-gradient(500px 260px at 50% 100%, #12341f 0%, #0b1410 75%);
+    }
+    .preview-spoti::after { display: none; }
+    .spoti-bar {
+      flex: 1;
+      border-radius: 4px 4px 0 0;
+      background: linear-gradient(180deg, #1ed760 0%, #128a3d 100%);
+      opacity: 0.85;
+      transition: transform 0.35s cubic-bezier(.34,1.56,.64,1);
+      transform-origin: bottom;
+    }
+    .project-card:hover .spoti-bar { transform: scaleY(1.08); }
+    .spoti-card:hover { border-color: rgba(30,215,96,0.4); }
+    .spoti-card .card-tag { color: #1ed760; }
+
     footer {
       margin-top: 72px;
       color: var(--text-mute);
@@ -324,6 +344,26 @@
           <h2>Film Koleksiyonu</h2>
           <p>İzlenmiş ve izlenecek filmlerin minimal bir arşivi. Katalog tadında, koyu tema, serif başlıklar.</p>
           <span class="card-cta">Koleksiyona git <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a href="https://spotilist.emreacar.tr/" class="project-card spoti-card" target="_blank" rel="noopener">
+        <div class="card-preview preview-spoti" aria-hidden="true">
+          <span class="vid-badge">Web</span>
+          <span class="spoti-bar" style="height:38%"></span>
+          <span class="spoti-bar" style="height:52%"></span>
+          <span class="spoti-bar" style="height:66%"></span>
+          <span class="spoti-bar" style="height:78%"></span>
+          <span class="spoti-bar" style="height:86%"></span>
+          <span class="spoti-bar" style="height:78%"></span>
+          <span class="spoti-bar" style="height:64%"></span>
+          <span class="spoti-bar" style="height:48%"></span>
+        </div>
+        <div class="card-body">
+          <span class="card-tag">Spotify · Node.js</span>
+          <h2>SpotiList</h2>
+          <p>Spotify kütüphanesinden tempo (BPM) öncelikli, ruh hâli uyumlu çalma listeleri üreten stüdyo. Tempo eğrileri, Camelot anahtar geçişleri, 30 sn önizleme.</p>
+          <span class="card-cta">Uygulamayı aç <span class="arrow">↗</span></span>
         </div>
       </a>
     </div>
